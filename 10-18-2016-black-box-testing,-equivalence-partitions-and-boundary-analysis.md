@@ -14,9 +14,9 @@ System fulfills the requirements and is correct in our environments.
 * Might also include customers tests --> continuous delivery
 
 ### Black box vs. Grey box vs. White box
-* White: look at code for coverage
-* Grey: look at the intermediate product that not visible to end users. e.g. Log entities, network I/O.
-* Black: focus on input and output
+* White(develpers): look at code for coverage
+* Grey(tester perspective): look at the intermediate product that not visible to end users. e.g. Log entities, network I/O.
+* Black(user perspective): focus on input and output
 
 ### Black Box
 * Functionality: The class and method do what they supposed to do.
@@ -25,7 +25,8 @@ System fulfills the requirements and is correct in our environments.
 * State Transitions. Any way user can jump or ship to state transition.
     * e.g. URL hashing to get to a different state in UI, back button, browser history, cache.
     * Need to check and reject.
-
+* Boundary cases and off-by-one errors. 
+    *You should test your system with a value that’s just a little too small or just outside the maximum allowable value. For example, checking month 12 (if your months go from 0–11) or month 13 will let you know if you’ve got things just right, or if someone slipped up and forgot about zero-based arrays.
 ### Broad concept of Bug
 * SW doesn't do sth Req. says it should do
 * SW does sth Req. says it shouldn't do

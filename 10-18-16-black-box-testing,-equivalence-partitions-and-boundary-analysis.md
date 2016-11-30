@@ -95,9 +95,13 @@ min min-1 min+1<br>
 max max-1 max+1
 Also, consider how data should represent in computers.
 2^n, 2^n+1, 2^n-1<br>
-default, null, none
+Default, Empty, Blank, Null, Zero, and None
 
 Consider how devious or clueless input users can be as well. Characters too few or too more. upper case & lower cases.
+
+### Sub-Boundary Conditions
+Some boundaries, though, that are internal to the software aren’t necessarily apparent to an end user but still need to be checked by the software tester. These are known as sub-boundary conditions or internal boundary conditions.
+> When you create your equivalence partitions, consider whether powers-of-two boundary conditions need to be included in your partition. For example, if your software accepts a range of numbers from 1 to 1000, you know to include in your valid partition 1 and 1000, maybe 2 and 999. To cover any possible powers-of-two sub-boundaries, also include the nibble boundaries of 14, 15, and 16, and the byte boundaries of 254, 255, and 256.
 
 ### A lot to test
 > Good code often has 3* as many lines as test code as application code.

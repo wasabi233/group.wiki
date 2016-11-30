@@ -58,6 +58,11 @@ Good Req. are like good code are testable.
     * Choose typically
 
 ### "Equivalence Partitions" (alas equivalent classes)
+> Equivalence partitioning is the process of methodically reducing the huge (infinite) set of possible test cases into a much smaller, but still equally effective, set.
+
+> An equivalence class or equivalence partition is a set of test cases that tests the same
+thing or reveals the same bug.
+
 * Set of values we expect SW to behave the same way.
 (Not same results)
     * For calc. might all positive integers to behave similarly, but zero or negative integers are different.
@@ -82,6 +87,8 @@ Relationship among multiple inputs must consisitent, check what happen when not(
 Need to check every input point and combinations of dependent input point. Ideally, check output point.
 
 ### Boundary Analysis
+> Boundary conditions are those situations at the edge of the planned operational limits of the software.
+
 A little bit off:
 
 min min-1 min+1<br>

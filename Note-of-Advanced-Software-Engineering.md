@@ -6,6 +6,6 @@ Welcome to the group wiki!
 
 [static testing (e.g., code inspection, static analysis)](https://github.com/wasabi233/group/wiki/11-01-16-static-testing-(e.g.,-code-inspection,-static-analysis))
 
-[debugging]()
+[debugging](https://github.com/wasabi233/group/wiki/11-03-16-exam-post-mortem,-debugging)
 
 [ending an iteration and beginning the next](https://github.com/wasabi233/group/wiki/11-10-16-ending-an-iteration-and-beginning-the-next#so-hire-more)

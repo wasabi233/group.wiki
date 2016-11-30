@@ -9,3 +9,5 @@ Welcome to the group wiki!
 [debugging](https://github.com/wasabi233/group/wiki/11-03-16-exam-post-mortem,-debugging)
 
 [ending an iteration and beginning the next](https://github.com/wasabi233/group/wiki/11-10-16-ending-an-iteration-and-beginning-the-next#so-hire-more)
+
+[refactoring, TDD](https://github.com/wasabi233/group/wiki/11-29-16-refactoring,-test%E2%80%90driven-development)

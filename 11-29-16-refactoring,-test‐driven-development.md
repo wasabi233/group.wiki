@@ -29,6 +29,28 @@ Ideally, exactly the same test cases should apply and exactly the same test case
 * When to refactor: before fixing a bug, after fixing a bug, before adding a feature, after adding a feature – include refactoring time as part of bug or feature user story (this appears to add timebut usually saves time later on)
 * Example refactorings: see https://refactoring.guru/catalog
 
+## Test‐driven development (TDD)
+* Basic idea is to write each test case before writing the code to implement (technically, TDD = test‐first development plus refactoring)
+* TDD is easier when adding a new feature to an existing system than to do from scratch, since the UI and infrastructure already exists. 
+* Then the test cases for the new feature should initially fail… (if a new test case already passes, something is wrong with the test case since the new feature doesn’t exist yet!)
+* In many cases the new test case will not even compile, so first step after failing compilation is to create stubs to enable compilation ‐ but the stubs shouldn’t “do” anything yet
+
+### Write just enough code, and no more, to make the test pass
+* Then re‐run the entire test suite, since your new code may have broken some previous test
+* If broken, fix the new/old code (or modify the old test) before continuing to additional new tests ‐ this is impractical for very large regression test suites, which may take hours/days to run, although there are test suite reduction tools that can help determine which code in existing tests are “affected” by the new/modified code
+* Rinse repeat: there should be multiple test cases for the new feature, each very simple, using equivalence classes and boundary conditions as in conventional testing
+* Writing just enough code to make a test pass may result in hardcoded constants and other
+smelly code. So refactor as soon as a test passes, before introducing the next test case
+
+### Initial test cases are system level, then unit level
+
+* System level TDD is sometimes called acceptance test driven‐development (ATDD) or behavior‐ driven development (BDD), and unit level TDD may be called developer TDD ‐ recall “unit” means method, function, subroutine, procedure, etc.
+
+TDD should, in principle, result in 100% statement/branch coverage, since every statement and every conditional is written to pass a specific test case that had previously failed. In practice, may not be possible to test all UI, database, legacy, framework, third‐party code
+
+### Goal of TDD is specification instead of validation
+* TDD is a requirements technique – the set of test cases defines what the feature should do (conditions of satisfaction)
+* TDD is also a design technique – thinking about how to fulfill the system level test cases requires determining the data types and subroutines
 
 
 

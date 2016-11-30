@@ -4,6 +4,7 @@
 ### Unit Testing vs. System Testing (Both are required)
 * Unit tests test code. Is the code correct and do tests do the things right in class and method level?
 * System tests test system. System fulfills all the requirements including user stories, use cases, non-functional requirements etc.
+
 ### Acceptance test = customers variant of system tests
 
 System fulfills the requirements and is correct in our environments.
